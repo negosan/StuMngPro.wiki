@@ -1,5 +1,4 @@
-Welcome to the StuMngPro wiki!
-项目概述
+<p>项目概述</p>
 项目背景
 项目成员
 进度安排
