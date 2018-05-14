@@ -1,4 +1,4 @@
-image::http://www.scholat.com/images/default.png[testing]项目概述
+![test](http://www.scholat.com/images/default.png)项目概述
 项目背景
 项目成员
 进度安排
