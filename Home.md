@@ -24,13 +24,21 @@ _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
 ![成绩管理](https://github.com/negosan/Automatically-fill/blob/master/03.png?raw=true)
 ![管理员管理](https://github.com/negosan/Automatically-fill/blob/master/04.png?raw=true)
 * ## 数据流图
+顶层数据流图
 ![1.JPG](https://i.loli.net/2018/05/15/5afafc4a772a2.jpg)
+**0层数据流图**
 ![2.JPG](https://i.loli.net/2018/05/15/5afafc4ca7f51.jpg)
+**1层数据流图**
 ![3.JPG](https://i.loli.net/2018/05/15/5afafc4cabf5a.jpg)
+**2层数据流图**
 ![4.JPG](https://i.loli.net/2018/05/15/5afafc4caa80c.jpg)
+**3层数据流图**
 ![5.JPG](https://i.loli.net/2018/05/15/5afafc4ca9246.jpg)
+**4层数据流图**
 ![6.JPG](https://i.loli.net/2018/05/15/5afafc4ca6356.jpg)
+**5层数据流图**
 ![7.JPG](https://i.loli.net/2018/05/15/5afafc4ca70e7.jpg)
+**6层数据流图**
 ![8.JPG](https://i.loli.net/2018/05/15/5afafc4cad566.jpg)              
 * ## Brown Cow模型
  * UML活动图(How-Now)
