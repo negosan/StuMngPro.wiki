@@ -27,7 +27,7 @@ _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
        ![数据流图](https://static.xmt.cn/3631134291242017337.png)               
 * ## Brown Cow模型
  * UML活动图(How-Now)
-1. 
+1. ![How_Now](https://github.com/negosan/Automatically-fill/blob/master/%E6%88%90%E7%BB%A9%E6%9F%A5%E8%AF%A2%E6%B4%BB%E5%8A%A8%E5%9B%BE.PNG?raw=true)
 1. 
  * 基本业务用例(What-Now)
 1. 
