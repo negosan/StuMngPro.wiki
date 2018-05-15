@@ -22,6 +22,9 @@ _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
 ![学生信息管理](https://raw.githubusercontent.com/negosan/Automatically-fill/master/01.png)
 * ## 数据流图
 * ## Brown Cow模型
-* ## UML活动图
+ * ### UML活动图
+ * ### 基本业务用例
+ * ### 增强的基本业务用例
+ * ### 产品用例场景
 * ## 业务用例研讨会
 # **Q&A**#
