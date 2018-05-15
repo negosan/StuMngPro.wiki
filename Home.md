@@ -24,7 +24,7 @@ _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
 ![成绩管理](https://github.com/negosan/Automatically-fill/blob/master/03.png?raw=true)
 ![管理员管理](https://github.com/negosan/Automatically-fill/blob/master/04.png?raw=true)
 * ## 数据流图
-       ![](https://static.xmt.cn/3631134291242017337.png)               
+       ![数据流图](https://static.xmt.cn/3631134291242017337.png)               
 * ## Brown Cow模型
  * UML活动图(How-Now)
 1. 
