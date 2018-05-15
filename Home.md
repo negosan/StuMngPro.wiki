@@ -20,6 +20,9 @@ _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
 * ## 系统功能结构图
 根据学生学籍管理的实际情况，将系统分为学生信息管理，课程管理，成绩管理和管理员管理四个部分。
 ![学生信息管理](https://raw.githubusercontent.com/negosan/Automatically-fill/master/01.png)
+![课程管理](https://github.com/negosan/Automatically-fill/blob/master/02.png?raw=true)
+![成绩管理](https://github.com/negosan/Automatically-fill/blob/master/03.png?raw=true)
+![管理员管理](https://github.com/negosan/Automatically-fill/blob/master/04.png?raw=true)
 * ## 数据流图
        ![](https://static.xmt.cn/3631134291242017337.png)               
 * ## Brown Cow模型
