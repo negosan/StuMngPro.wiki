@@ -40,6 +40,7 @@ _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
 **2层数据流图**
 
 ![4.JPG](https://i.loli.net/2018/05/15/5afafc4caa80c.jpg)
+
 **3层数据流图**
 
 ![5.JPG](https://i.loli.net/2018/05/15/5afafc4ca9246.jpg)
