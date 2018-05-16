@@ -17,12 +17,7 @@
 > _注：学生基本信息至少包括：学号、姓名、班级、专业、院系、课程成绩、性别、年级、出生日期、政治面貌、民族、电话、Email地址、状态（如休学、在读、毕业、退学等）。_
 _保存管理员修改学生基本信息或删除学生基本信息的操作记录（含操作时间）。_
 _注册新的学生后，其学号不能被修改，并且学号必须唯一。_
-* ## 系统功能结构图
-根据学生学籍管理的实际情况，将系统分为学生信息管理，课程管理，成绩管理和管理员管理四个部分。
-![学生信息管理](https://raw.githubusercontent.com/negosan/Automatically-fill/master/01.png)
-![课程管理](https://github.com/negosan/Automatically-fill/blob/master/02.png?raw=true)
-![成绩管理](https://github.com/negosan/Automatically-fill/blob/master/03.png?raw=true)
-![管理员管理](https://github.com/negosan/Automatically-fill/blob/master/04.png?raw=true)
+* ## ![系统功能结构](https://github.com/negosan/StuMngPro/wiki/%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E7%BB%93%E6%9E%84%E5%9B%BE)
 * ## 数据流图
   
 **顶层数据流图**
